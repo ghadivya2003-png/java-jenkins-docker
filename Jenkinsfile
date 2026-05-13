@@ -3,12 +3,6 @@ pipeline {
 
     stages {
 
-        stage('Clone GitHub Repo') {
-            steps {
-                git 'https://github.com/ghadivya2003-png/java-jenkins-docker.git'
-            }
-        }
-
         stage('Build Docker Image') {
             steps {
                 sh 'docker build -t java-jenkins-app .'
